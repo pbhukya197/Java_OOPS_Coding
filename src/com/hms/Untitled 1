@@ -1,0 +1,36 @@
+Hospital Staff Management System
+
+A hospital employs different types of staff members.
+
+All staff members share common information:
+
+		Name
+
+		ID
+
+		Base salary
+	
+There are different types of staff:
+
+		Doctor
+
+		Nurse
+
+Each staff member:
+
+		Must calculate salary (rules differ by role)
+
+		Must display their details
+
+Salary Rules:
+
+		Doctor → Base salary + consultation bonus
+
+		Nurse → Base salary + night shift allowance
+		
+		
+OOP Pillar				Where it is used
+Encapsulation			Private fields + getters/setters
+Inheritance				Doctor, Nurse ← Staff
+Abstraction				Abstract Staff class
+Polymorphism			Same method calculateSalary() behaves differently

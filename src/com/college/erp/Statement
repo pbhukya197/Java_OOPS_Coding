@@ -1,0 +1,85 @@
+The ERP system should manage the academic and administrative activities of a college. The system must handle information related to students, faculty, courses, departments, and academic records.
+
+Functional Requirements:
+
+College Structure
+
+The college consists of multiple departments.
+
+Each department has:
+
+Department name
+
+Head of the department (HOD)
+
+Student Management
+
+For each student, maintain:
+
+Student ID
+
+Name
+
+Year of admission
+
+Department
+
+List of enrolled courses
+
+Academic performance (marks/grades)
+
+The system should be able to:
+
+Enroll a student in courses
+
+Display complete student information
+
+Calculate and display the student’s average marks or GPA
+
+Faculty Management
+
+For each faculty member, maintain:
+
+Faculty ID
+
+Name
+
+Department
+
+Courses taught
+
+The system should be able to:
+
+Assign courses to faculty
+
+Display faculty details
+
+Course Management
+
+For each course, maintain:
+
+Course code
+
+Course name
+
+Credit value
+
+Assigned faculty
+
+Administrative Operations
+
+Update department details (such as changing HOD)
+
+Transfer a student from one department to another
+
+Display reports for students, faculty, and courses
+
+System Constraints
+
+Use encapsulation to protect data
+
+Use inheritance where applicable (e.g., Student and Faculty inheriting from a common Person class)
+
+Use abstraction for defining common behaviors
+
+Use polymorphism to handle different user roles and operations
